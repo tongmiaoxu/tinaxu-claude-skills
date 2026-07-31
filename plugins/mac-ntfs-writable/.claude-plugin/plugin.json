@@ -1,0 +1,14 @@
+{
+  "name": "mac-ntfs-writable",
+  "description": "Diagnose and permanently fix a read-only NTFS/Windows-formatted external drive on macOS, automating a reliable read-write remount via ntfs-3g instead of depending on unreliable GUI tools like Mounty.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tina Xu",
+    "email": "tina@scenix.ai",
+    "url": "https://github.com/tongmiaoxu"
+  },
+  "homepage": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "repository": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "license": "MIT",
+  "keywords": ["macos", "ntfs", "ntfs-3g", "macfuse", "external-drive", "launchd", "mounty"]
+}

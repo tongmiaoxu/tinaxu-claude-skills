@@ -1,0 +1,56 @@
+#!/bin/bash
+
+UUID="{{VOLUME_UUID}}"
+MOUNTPOINT="{{MOUNTPOINT}}"
+NTFS3G="{{NTFS3G_PATH}}"
+LOCKDIR="/var/run/{{LABEL}}.lock.d"
+LOGFILE="/var/log/{{LABEL}}.log"
+
+log() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*" >> "$LOGFILE"; }
+
+# macOS has no `flock` by default (it's a Linux/util-linux tool) - use an
+# atomic mkdir as a portable lock instead of depending on it.
+mkdir "$LOCKDIR" 2>/dev/null || exit 0
+trap 'rmdir "$LOCKDIR"' EXIT
+
+info=$(diskutil info "$UUID" 2>/dev/null)
+[ -z "$info" ] && exit 0
+
+mounted=$(echo "$info" | awk -F': +' '/^ *Mounted:/{print $2}')
+[ "$mounted" != "Yes" ] && exit 0
+
+personality=$(echo "$info" | awk -F': +' '/File System Personality/{print $2}')
+[ "$personality" != "NTFS" ] && exit 0
+
+readonly_line=$(echo "$info" | grep "Volume Read-Only:")
+case "$readonly_line" in
+  *Yes*) ;;
+  *) exit 0 ;;
+esac
+
+devnode=$(echo "$info" | awk -F': +' '/Device Node/{print $2}' | tr -d ' ')
+[ -z "$devnode" ] && exit 0
+
+log "Detected read-only NTFS mount at $devnode, switching to ntfs-3g read-write"
+
+unmounted=0
+for i in 1 2 3; do
+  if diskutil unmount "$devnode" >>"$LOGFILE" 2>&1; then
+    unmounted=1
+    break
+  fi
+  sleep 2
+done
+
+if [ "$unmounted" -ne 1 ]; then
+  log "Could not unmount $devnode after retries, giving up"
+  exit 0
+fi
+
+mkdir -p "$MOUNTPOINT"
+
+if "$NTFS3G" "$devnode" "$MOUNTPOINT" -olocal -oallow_other -onoappledouble >>"$LOGFILE" 2>&1; then
+  log "Remounted $devnode at $MOUNTPOINT read-write"
+else
+  log "ntfs-3g mount failed for $devnode"
+fi
