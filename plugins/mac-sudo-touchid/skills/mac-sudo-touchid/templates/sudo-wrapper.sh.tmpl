@@ -1,0 +1,7 @@
+#!/bin/bash
+inner=""
+for arg in "$@"; do
+  inner+=" $(printf '%q' "$arg")"
+done
+escaped=$(printf '%s' "$inner" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g')
+osascript -e "do shell script \"${escaped}\" with administrator privileges"

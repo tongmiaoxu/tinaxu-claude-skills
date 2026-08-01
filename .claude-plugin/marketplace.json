@@ -13,6 +13,13 @@
       "description": "Diagnose and permanently fix a read-only NTFS/Windows-formatted external drive on macOS with an automated read-write remount.",
       "category": "utilities",
       "keywords": ["macos", "ntfs", "ntfs-3g", "macfuse", "external-drive"]
+    },
+    {
+      "name": "mac-sudo-touchid",
+      "source": "./plugins/mac-sudo-touchid",
+      "description": "Make sudo commands run through Claude Code prompt interactively via Touch ID/password instead of failing or requiring a separate terminal.",
+      "category": "utilities",
+      "keywords": ["macos", "sudo", "touch-id", "administrator-privileges", "osascript"]
     }
   ]
 }

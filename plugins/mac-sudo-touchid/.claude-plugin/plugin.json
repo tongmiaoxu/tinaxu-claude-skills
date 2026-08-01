@@ -1,0 +1,14 @@
+{
+  "name": "mac-sudo-touchid",
+  "description": "Make sudo commands run through Claude Code (or any tool without a controlling terminal) prompt interactively via macOS's native Touch ID/password authorization dialog, instead of failing or requiring a separate terminal.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tina Xu",
+    "email": "tina@scenix.ai",
+    "url": "https://github.com/tongmiaoxu"
+  },
+  "homepage": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "repository": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "license": "MIT",
+  "keywords": ["macos", "sudo", "touch-id", "administrator-privileges", "osascript"]
+}
