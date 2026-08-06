@@ -17,9 +17,9 @@
     {
       "name": "mac-sudo-touchid",
       "source": "./plugins/mac-sudo-touchid",
-      "description": "Make sudo commands run through Claude Code prompt interactively via Touch ID/password instead of failing or requiring a separate terminal.",
+      "description": "Make sudo commands run through Claude Code prompt interactively — Touch ID/password on macOS, a GUI askpass dialog on Linux — instead of failing or requiring a separate terminal.",
       "category": "utilities",
-      "keywords": ["macos", "sudo", "touch-id", "administrator-privileges", "osascript"]
+      "keywords": ["macos", "linux", "sudo", "touch-id", "administrator-privileges", "osascript", "sudoplz", "askpass"]
     }
   ]
 }
