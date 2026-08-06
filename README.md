@@ -7,7 +7,7 @@ A personal marketplace of [Claude Code](https://claude.com/product/claude-code) 
 ```
 /plugin marketplace add tongmiaoxu/tinaxu-claude-skills
 /plugin install mac-ntfs-writable@tinaxu-claude-skills
-/plugin install mac-sudo-touchid@tinaxu-claude-skills
+/plugin install sudo-gui-auth@tinaxu-claude-skills
 ```
 
 ## Plugins
@@ -15,7 +15,7 @@ A personal marketplace of [Claude Code](https://claude.com/product/claude-code) 
 | Plugin | What it does |
 | --- | --- |
 | [`mac-ntfs-writable`](./plugins/mac-ntfs-writable) | Diagnoses and permanently fixes a read-only NTFS/Windows-formatted external drive on macOS — automated read-write remount via `ntfs-3g` and a LaunchDaemon, no dependence on GUI helper apps like Mounty. |
-| [`mac-sudo-touchid`](./plugins/mac-sudo-touchid) | Makes `sudo` commands run through Claude Code prompt interactively via Touch ID/password (a native macOS dialog) instead of failing or requiring a separate terminal. |
+| [`sudo-gui-auth`](./plugins/sudo-gui-auth) | Makes `sudo` commands run through Claude Code prompt interactively via a native GUI dialog — Touch ID/password on macOS, an askpass dialog on Linux — instead of failing or requiring a separate terminal. |
 
 ## Adding a new plugin
 

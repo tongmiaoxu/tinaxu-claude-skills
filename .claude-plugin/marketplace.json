@@ -15,8 +15,8 @@
       "keywords": ["macos", "ntfs", "ntfs-3g", "macfuse", "external-drive"]
     },
     {
-      "name": "mac-sudo-touchid",
-      "source": "./plugins/mac-sudo-touchid",
+      "name": "sudo-gui-auth",
+      "source": "./plugins/sudo-gui-auth",
       "description": "Make sudo commands run through Claude Code prompt interactively — Touch ID/password on macOS, a GUI askpass dialog on Linux — instead of failing or requiring a separate terminal.",
       "category": "utilities",
       "keywords": ["macos", "linux", "sudo", "touch-id", "administrator-privileges", "osascript", "sudoplz", "askpass"]

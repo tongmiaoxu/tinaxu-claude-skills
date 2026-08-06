@@ -1,5 +1,5 @@
 {
-  "name": "mac-sudo-touchid",
+  "name": "sudo-gui-auth",
   "description": "Make sudo commands run through Claude Code (or any tool without a controlling terminal) prompt interactively via a native GUI dialog (Touch ID/password on macOS, an askpass dialog on Linux), instead of failing or requiring a separate terminal.",
   "version": "1.1.0",
   "author": {
