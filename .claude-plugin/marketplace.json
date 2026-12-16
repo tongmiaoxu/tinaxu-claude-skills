@@ -20,6 +20,13 @@
       "description": "Make sudo commands run through Claude Code prompt interactively — Touch ID/password on macOS, a GUI askpass dialog on Linux — instead of failing or requiring a separate terminal.",
       "category": "utilities",
       "keywords": ["macos", "linux", "sudo", "touch-id", "administrator-privileges", "osascript", "sudoplz", "askpass"]
+    },
+    {
+      "name": "ai-short-film",
+      "source": "./plugins/ai-short-film",
+      "description": "Turn a rough idea into a finished AI short film: shot plan, prompts for Gemini stills and Google Flow clips, then free offline narration, captions, transitions and ffmpeg assembly.",
+      "category": "creative",
+      "keywords": ["video", "short-film", "ai-video", "gemini", "google-flow", "tts", "ffmpeg"]
     }
   ]
 }
