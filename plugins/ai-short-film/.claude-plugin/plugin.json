@@ -1,0 +1,14 @@
+{
+  "name": "ai-short-film",
+  "description": "Turn a rough idea into a finished AI short film: shot plan and prompts for Gemini stills and Google Flow clips, then free offline narration (Kokoro), captions, transitions, music and ffmpeg assembly.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tina Xu",
+    "email": "tina@scenix.ai",
+    "url": "https://github.com/tongmiaoxu"
+  },
+  "homepage": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "repository": "https://github.com/tongmiaoxu/tinaxu-claude-skills",
+  "license": "MIT",
+  "keywords": ["video", "short-film", "ai-video", "gemini", "google-flow", "tts", "kokoro", "ffmpeg", "captions", "pitch"]
+}
